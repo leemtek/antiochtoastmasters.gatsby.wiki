@@ -1,1 +1,0 @@
-Toastmasters Intl: StyleGuide
