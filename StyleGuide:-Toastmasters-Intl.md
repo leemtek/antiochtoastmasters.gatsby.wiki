@@ -1,7 +1,18 @@
 Toastmasters Intl: StyleGuide
 
-Burgundy #770e29
+https://www.toastmasters.org/-/media/files/brand-materials/brand-items/brand-manual.ashx
 
-Dark Blue #024163
+Deep Red
+HEX: 772432
 
-Font: Raleway (https://fonts.google.com/specimen/Raleway Helvetica), Arial, San-serif
+Light Blue
+HEX: A9B2B1
+
+Dark Blue
+HEX: 004165
+
+Light Yellow
+HEX: F2DF74
+
+Light Red
+HEX: CD202C
